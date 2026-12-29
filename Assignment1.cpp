@@ -43,4 +43,6 @@ int main(){
 
     order1.checkout();
     order2.checkout();
+
+    return 0;
 }
